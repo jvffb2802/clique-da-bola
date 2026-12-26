@@ -1,18 +1,18 @@
 "use strict";
 // Modulos do Menu, na ordem definida pelo portal (futebol brasileiro e Selecao)
 const MODULES = [
+  ["ultimas", "Últimas Notícias"],
   ["mercado", "Mercado da Bola"],
   ["brasileirao-a", "Campeonato Brasileiro"],
+  ["estaduais", "Estaduais"],
+  ["copa-do-brasil", "Copa do Brasil"],
+  ["libertadores", "Libertadores"],
+  ["sul-americana", "Sul-Americana"],
   ["brasileirao-b", "Campeonato Brasileiro B"],
   ["brasileirao-c", "Campeonato Brasileiro C"],
   ["brasileirao-d", "Campeonato Brasileiro D"],
-  ["estaduais", "Estaduais"],
-  ["libertadores", "Libertadores"],
-  ["sul-americana", "Sul-Americana"],
   ["copas-estaduais", "Copas Estaduais"],
-  ["copa-do-brasil", "Copa do Brasil"],
   ["copinha", "Copa São Paulo de Futebol Jr"],
-  ["ultimas", "Últimas Notícias"],
   ["selecao", "Seleção Brasileira"],
   ["futebol-feminino", "Futebol Feminino"],
   ["jogue-conosco", "Jogue Conosco"],
