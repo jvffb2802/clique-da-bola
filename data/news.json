@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T17:02:15.939733Z",
+ "generated_at": "2026-12-26T17:07:14.699813Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a75771f39620480f",
+   "title": "Conheça os membros da comissão técnica de Pezzolano no Botafogo",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes Paulo Pezzolano chega ao Botafogo acompanhado de três novos profissionais na comissão técnica. Além dos membros fixos do corpo técnico, o uruguaio trará um auxiliar técnico…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/conheca-os-membros-da-comissao-tecnica-de-pezzolano-no-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T17:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "258984fdb3f0bfae",
    "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
@@ -2651,23 +2668,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
