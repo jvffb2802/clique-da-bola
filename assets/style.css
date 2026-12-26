@@ -194,3 +194,49 @@ img,svg,video{max-width:100%}
 .two-col>*,.grid>*,footer .cols>*,.admin-cards>*{min-width:0}
 .table-box{max-width:100%}
 @media(max-width:560px){table{min-width:480px}}
+
+/* redesign compacto 2026-12-26: cabecalho enxuto, tipografia proporcional */
+.topbar{padding:.65rem 0}
+.brand svg{width:42px;height:42px}
+.brand h1{font-size:clamp(1.25rem,3vw,1.7rem)}
+.brand p{font-size:.82rem;margin-top:.1rem}
+.btn{width:2.4rem;height:2.4rem;padding:0;border-radius:50%;font-size:1.05rem;line-height:1}
+.nav .wrap{padding-top:.45rem;padding-bottom:.45rem;flex-wrap:nowrap}
+.menu-btn{padding:.45rem .85rem;font-size:.95rem;border-radius:999px;flex:none}
+.search{flex:1;min-width:0;flex-wrap:nowrap}
+.search input,.search select{padding:.42rem .65rem;font-size:.88rem}
+main{padding:.9rem 0 2rem}
+.section-title{font-size:1.12rem;margin:1.3rem 0 .55rem;border-left-width:5px}
+.lead{font-size:.9rem;margin-bottom:.8rem}
+.hero{padding:clamp(1rem,3vw,1.7rem)}
+.hero h2{font-size:clamp(1.3rem,3.6vw,2rem)}
+.hero p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.95rem}
+.grid{gap:.8rem}
+.card{padding:.85rem;gap:.45rem}
+.card h3{font-size:1rem}
+.card p{font-size:.9rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:640px){
+  .topbar{padding:.5rem 0}
+  .brand{gap:.55rem}
+  .brand svg{width:34px;height:34px}
+  .brand h1{font-size:1.12rem}
+  .brand p{display:none}
+  .btn{width:2.15rem;height:2.15rem;font-size:.95rem}
+  .nav .wrap{gap:.4rem;padding-top:.4rem;padding-bottom:.4rem}
+  .menu-btn{padding:.42rem .7rem;font-size:.9rem}
+  .search{gap:.4rem}
+  .search input,.search select{font-size:.85rem;padding:.4rem .55rem}
+  .nav-module{display:none}
+  main{padding:.7rem 0 1.6rem}
+  .section-title{font-size:1.02rem;margin:1rem 0 .45rem}
+  .section-title:first-child{margin-top:0}
+  #module-lead{display:none}
+  .lead{font-size:.85rem;margin-bottom:.6rem}
+  .hero{padding:1rem;border-radius:12px}
+  .hero h2{font-size:1.28rem}
+  .hero p{font-size:.9rem}
+  .grid{gap:.65rem}
+  .card{padding:.75rem;border-radius:12px}
+  .card h3{font-size:.98rem}
+  footer{padding:1.2rem 0;font-size:.85rem}
+}
