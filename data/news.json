@@ -1,45 +1,9 @@
 {
- "generated_at": "2026-12-26T16:37:13.445141Z",
+ "generated_at": "2026-12-26T16:42:30.381003Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T16:27:20.186885Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T16:27:20.186468Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
   {
    "id": "258984fdb3f0bfae",
    "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
@@ -47,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T16:27:20.185981Z",
+   "published_at": "2026-12-26T16:49:47Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -64,13 +28,49 @@
    }
   },
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:49:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:49:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
    "id": "d3fe504521d3c69b",
    "title": "Fica? Os bastidores de como foi reunião entre Lucas Moura e São Paulo no Natal",
    "summary": "Futuro de Lucas Moura no São Paulo ainda está em aberto, mas ganhou novos capítulos",
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17677763/fica-bastidores-como-foi-reuniao-entre-lucas-moura-sao-paulo-natal",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T16:27:20.185463Z",
+   "published_at": "2026-12-26T16:48:38Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2278,7 +2278,7 @@
   {
    "id": "549911f3e04a9d21",
    "title": "Reforço do Grêmio, Bruno Rodrigues mobiliza redes sociais duas vezes após anúncio; entenda",
-   "summary": "Grêmio divulga vídeo de anúncio do atacante Bruno Rodrigues O atacante Bruno Rodrigues ainda não estreou pelo Grêmio, mas já causou alvoroço nas redes sociais duas vezes nesta semana. Um desabafo e uma foto no Natal causaram repercussão entre os torcedores. +…",
+   "summary": "Reforço do Grêmio aparece com roupas vermelhas e gera repercussão nas redes O atacante Bruno Rodrigues ainda não estreou pelo Grêmio, mas já causou alvoroço nas redes sociais duas vezes nesta semana. Um desabafo e uma foto no Natal causaram repercussão entre…",
    "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/25/reforco-do-gremio-bruno-rodrigues-mobiliza-redes-sociais-duas-vezes-apos-anuncio-entenda.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
