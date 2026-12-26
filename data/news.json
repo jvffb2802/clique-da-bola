@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:47:13.435969Z",
+ "generated_at": "2026-12-26T16:52:24.818508Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -78,6 +78,46 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "f60dc6cfa1ce16c8",
+   "title": "Justiça suspende restrições, CBF nega volta ao associativo e Amazonas segue com 17 transfer bans; entenda",
+   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Amazonas FC conseguiu uma decisão favorável na Justiça do Trabalho em um processo envolvendo uma dívida trabalhista da SAF com o jogador Jorge Andrés Roa Jiménez. O desembargador José…",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/26/justica-suspende-restricoes-cbf-nega-volta-ao-associativo-e-amazonas-segue-com-17-transfer-bans-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T16:46:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "amazonas"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
+  },
+  {
+   "id": "e3c4ee6890f7c07a",
+   "title": "Belé se acerta com Bragantino, e negociação do Palmeiras por Lucas Barbosa fica perto de anúncio",
+   "summary": "Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras Erick Belé acertou durante o feriado de Natal os termos de seu contrato com o Bragantino, e a negociação que levará Lucas Barbosa para o Palmeiras agora está perto de ser…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/bele-se-acerta-com-bragantino-e-negociacao-do-palmeiras-por-lucas-barbosa-fica-perto-de-anuncio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T16:46:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "bragantino"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino"
    }
   },
   {
@@ -2578,42 +2618,6 @@
     "bahia": "Bahia",
     "galvez": "Galvez",
     "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
-   "id": "295e9ec919c70a76",
-   "title": "Mais de 1 milhão de torcedores: veja raio-x do público do Cruzeiro no Mineirão em 2026",
-   "summary": "Cruzeiro ou Santos? Gabigol ainda não sabe onde vai jogar em 2027 O Cruzeiro mostrou, pelo segundo ano seguido, que está em sintonia com a torcida. O clube bateu a marca de 1,2 milhão de torcedores em jogos no Mineirão em 2026, repetindo o feito da temporada…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/mais-de-1-milhao-de-torcedores-veja-raio-x-do-publico-do-cruzeiro-no-mineirao-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:46:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "56ecfa9a55c76dcb",
-   "title": "Neymar esconde rosto em fotos de Natal e gera mistério",
-   "summary": "Jogador do Santos apareceu em cliques da esposa Bruna Biancardi, mas evitou mostrar a parte frontal; especulações de procedimento estético circulam",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-esconde-rosto-em-fotos-de-natal-e-gera-misterio/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T15:46:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
